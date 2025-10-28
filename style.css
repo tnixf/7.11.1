@@ -1,0 +1,26 @@
+.book-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.add-btn {
+    background-color: green;
+    color: white;
+}
+
+.search-btn {
+    background-color: blue;
+    color: white;
+}
+
+.book-item.highlight {
+    background-color: yellow;
+}
